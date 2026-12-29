@@ -1,8 +1,10 @@
 {
-  "version": "0.3.2",
-  "bytes": 109205138,
-  "sha256": "f2d6610a0aac65284bf57a520343465a22653fad5f7b8b8033245a1bded5bbcf",
+  "version": "0.4.0",
+  "bytes": 109223887,
+  "sha256": "9db316477a4bde1724c8d45e474fc5ad427467916ac51f07cd91c824b9b74e26",
   "notas": [
-    "La Pro solo se abre con un acceso dado por el dueño. Tus muebles, precios y accesos quedan como estaban."
+    "Regla para medir, módulos que se pegan al arrastrarlos, y estantes y divisiones con la medida exacta.",
+    "Tres planes: Gratis, Medio y Full. Los accesos que ya diste siguen igual.",
+    "Dibujar el mueble de frente, desde el plan Medio. Los planos, el DXF, las etiquetas y el plano de cada placa también pasan al Medio."
   ]
 }

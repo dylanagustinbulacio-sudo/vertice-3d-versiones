@@ -1,9 +1,8 @@
 {
-  "version": "0.3.1",
-  "bytes": 109197949,
-  "sha256": "e137c0615549df3f8c871fd5a2cc0722cbe72efeffa740dcf85bf692d5584dea",
+  "version": "0.3.2",
+  "bytes": 109205138,
+  "sha256": "f2d6610a0aac65284bf57a520343465a22653fad5f7b8b8033245a1bded5bbcf",
   "notas": [
-    "El programa se actualiza con un botón",
-    "Sin ajuste en el despiece: se decide en obra"
+    "La Pro solo se abre con un acceso dado por el dueño. Tus muebles, precios y accesos quedan como estaban."
   ]
 }
